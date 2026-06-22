@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1",
+  "generated_at": "2026-06-19T00:00:00.000Z",
+  "syllabus_version": "2024",
+  "domains": [
+    {
+      "id": "ai_overview",
+      "label_ja": "AI概論・歴史",
+      "file": "ai_overview.json",
+      "question_count": 18,
+      "cross_checked_count": 18
+    },
+    {
+      "id": "machine_learning",
+      "label_ja": "機械学習",
+      "file": "machine_learning.json",
+      "question_count": 18,
+      "cross_checked_count": 18
+    },
+    {
+      "id": "deep_learning_basics",
+      "label_ja": "ディープラーニング基礎",
+      "file": "deep_learning_basics.json",
+      "question_count": 20,
+      "cross_checked_count": 20
+    },
+    {
+      "id": "deep_learning_advanced",
+      "label_ja": "ディープラーニング応用",
+      "file": "deep_learning_advanced.json",
+      "question_count": 18,
+      "cross_checked_count": 18
+    },
+    {
+      "id": "math_statistics",
+      "label_ja": "数理・統計",
+      "file": "math_statistics.json",
+      "question_count": 18,
+      "cross_checked_count": 18
+    },
+    {
+      "id": "data_processing",
+      "label_ja": "データ加工・処理",
+      "file": "data_processing.json",
+      "question_count": 18,
+      "cross_checked_count": 18
+    },
+    {
+      "id": "ai_application",
+      "label_ja": "AI社会実装・ビジネス",
+      "file": "ai_application.json",
+      "question_count": 19,
+      "cross_checked_count": 19
+    },
+    {
+      "id": "ai_ethics_law",
+      "label_ja": "AI倫理・法律・セキュリティ",
+      "file": "ai_ethics_law.json",
+      "question_count": 23,
+      "cross_checked_count": 23
+    }
+  ],
+  "total_questions": 152,
+  "total_cross_checked": 152
+}
